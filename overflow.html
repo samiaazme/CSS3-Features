@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overflow</title>
+    <style>
+        .box{
+            width: 300px;
+            height: 300px;
+            border: 3px solid steelblue;
+        }
+        #box_1 {
+            /* overflow: scroll;
+            overflow-x: hidden; */
+            /* overflow-y: scroll; */
+            overflow-y: auto;
+        }
+        .ellipsis {
+            width: 200px;
+            border: 2px solid black;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            /* text-overflow: clip; */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <p title="I am A newbie developer who is doing a course regularly and trying my best heart and soul to do complete all my modules in time." class="ellipsis">I am A newbie developer who is doing a course regularly and trying my best heart and soul to do complete all my modules in time.</p>
+    </header>
+    <section>
+        <div id="box_1" class="box">
+            <h3>My Text Box 1</h3>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Incidunt tempore rem saepe porro odit modi qui possimus, ipsa, aperiam natus omnis ducimus obcaecati, officia aut sit id laboriosam. Praesentium provident debitis, facere ea rem eaque iure quos amet. Illum dolores quas veniam assumenda sequi consectetur veritatis id, qui autem? Quia est voluptate, expedita eaque animi voluptatibus tempore at blanditiis dicta commodi quas autem laborum, doloremque architecto sint odit alias deleniti quibusdam officia, accusamus ipsa iure dolore sed? Molestias, incidunt. Unde tenetur ipsum, quisquam maiores nobis vitae. Laborum provident voluptate neque exercitationem odio facere est possimus in reprehenderit atque repellat dolorem quaerat, cumque sed esse delectus, vitae nulla dolorum! Ea excepturi labore magni placeat odit recusandae et ratione illum repellendus, in distinctio possimus quisquam ad odio rem autem quaerat! Ex consectetur repudiandae quod fugiat, nesciunt repellat odio porro illo. Distinctio odio laudantium atque iusto enim placeat ut quisquam quo ex blanditiis, porro earum error autem possimus minima eius similique ullam maxime nostrum molestiae expedita impedit corporis saepe ipsum? Consequatur explicabo obcaecati sunt amet sapiente temporibus a debitis exercitationem rerum suscipit! Vitae doloremque exercitationem in itaque dolorem ex nisi blanditiis, error modi totam voluptatem corporis nobis amet. Repellendus possimus quasi iusto expedita.</p>
+        </div>
+        <div class="box">
+            <h3>My Text Box 2</h3>
+            <p>Pariatur mollitia, voluptatem sequi veniam eum ullam quae vitae molestias, voluptate cumque earum corporis? Velit magnam esse, autem blanditiis tenetur quo, quae aspernatur doloremque voluptatem ea, dolore error dolor suscipit quis. Corrupti alias ad aspernatur pariatur ipsam explicabo, consectetur eveniet sapiente ratione ipsum aut nam tempora illo, molestias, veritatis culpa deserunt vitae? Hic est illo mollitia nemo, similique distinctio? Voluptas modi vero saepe quaerat quibusdam alias quas mollitia incidunt iusto maxime. Iste, nesciunt! Ut illum iste necessitatibus ullam officia repellat ipsa consequuntur vel sapiente veniam rerum, numquam unde voluptatem maiores accusamus perspiciatis, placeat dolores, cupiditate blanditiis ab molestias impedit dolore eum. Nesciunt officia repellat esse assumenda adipisci culpa excepturi vero quaerat amet aliquid dignissimos, id sit ipsum voluptatibus iste, voluptatem laboriosam? Vitae reiciendis pariatur recusandae nulla a corrupti ea omnis quis, necessitatibus tempore nam fugit, voluptates eligendi quas vel nostrum facere est non sint, error consectetur perferendis? Velit reiciendis facilis nisi eveniet itaque dolor iusto suscipit adipisci libero rem a perferendis voluptas eum molestias incidunt nihil, obcaecati accusantium quod iste doloribus nesciunt optio necessitatibus similique consequatur! At nisi in eaque iure minima illo sit dicta, repellat possimus, eligendi, ullam libero enim alias blanditiis ipsam vitae maxime? Maxime unde qui ratione.</p>
+        </div>
+    </section>
+</body>
+</html>
